@@ -1,0 +1,8 @@
+{
+	"appId": "com.zambstore.launcher",
+	"appName": "ZambStore",
+	"webDir": "../store-ui/dist",
+	"server": {
+		"androidScheme": "https"
+	}
+}

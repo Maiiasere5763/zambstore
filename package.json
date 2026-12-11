@@ -1,0 +1,17 @@
+{
+  "name": "app-store-launcher",
+  "version": "1.0.0",
+  "private": true,
+  "workspaces": [
+    "packages/*",
+    "apps/*"
+  ],
+  "scripts": {
+    "dev:web": "npm run dev --workspace=store-ui",
+    "build:web": "npm run build --workspace=store-ui",
+    "dev:desktop": "npm run tauri dev --workspace=desktop-launcher",
+    "build:desktop": "npm run tauri build --workspace=desktop-launcher",
+    "typecheck": "npm run typecheck --workspaces --if-present",
+    "test": "npm run test --workspaces --if-present"
+  }
+}

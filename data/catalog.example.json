@@ -1,0 +1,192 @@
+{
+  "storeName": "ZambStore",
+  "updatedAt": "2026-12-11T18:10:00Z",
+  "apps": [
+    {
+      "id": "mythos-forge",
+      "slug": "mythos-forge",
+      "name": "Mythos Forge",
+      "tagline": "Estúdio de criação de cartas mitológicas, decks e exportação em alta resolução / PDF.",
+      "description": "## Mythos Forge\n\nEstúdio completo para criação, edição e gerenciamento de **cartas mitológicas** com armazenamento local em IndexedDB e exportação direta para imagem e PDF.\n\n### Recursos principais\n- Editor visual de cartas com temas e atributos customizáveis\n- Exportação instantânea em PNG e PDF (`html-to-image` + `jsPDF`)\n- Suporte nativo para Windows (Tauri) e Android (APK)",
+      "category": "Jogos & Arte",
+      "tags": ["cartas", "mitologia", "design", "gamedev"],
+      "developer": "Rennan Zambrotti",
+      "iconUrl": "https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?auto=format&fit=crop&w=256&q=80",
+      "bannerUrl": "https://images.unsplash.com/photo-1518709268805-4e9042af9f23?auto=format&fit=crop&w=1200&q=80",
+      "screenshots": [
+        "https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?auto=format&fit=crop&w=1000&q=80",
+        "https://images.unsplash.com/photo-1518709268805-4e9042af9f23?auto=format&fit=crop&w=1000&q=80"
+      ],
+      "featured": true,
+      "platforms": {
+        "windows": {
+          "version": "1.0.0",
+          "releaseDate": "2026-12-11",
+          "changelog": "- Lançamento inicial no ZambStore\n- Exportação de cartas em PNG e PDF\n- Persistência offline com IndexedDB",
+          "installType": "portable_zip",
+          "fileName": "mythos-forge-1.0.0-win64.zip",
+          "executableRelativePath": "MythosForge.exe",
+          "downloadUrl": "https://github.com/rennaz2702/mythology-card-studio/releases/download/v1.0.0/mythos-forge-1.0.0-win64.zip",
+          "sizeBytes": 42850000,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "android": {
+          "packageName": "com.zambstore.mythosforge",
+          "version": "1.0.0",
+          "versionCode": 10,
+          "minSdk": 24,
+          "releaseDate": "2026-12-11",
+          "changelog": "- Versão Android empacotada via Tauri v2\n- Interface responsiva para telas touch",
+          "fileName": "mythos-forge-1.0.0.apk",
+          "downloadUrl": "https://github.com/rennaz2702/mythology-card-studio/releases/download/v1.0.0/mythos-forge-1.0.0.apk",
+          "sizeBytes": 24600000,
+          "sha256": "a665a45920422f9d417e4867efdc4fb8a04a1f3fff1fa07e998e86f7f7a27ae3"
+        }
+      }
+    },
+    {
+      "id": "thais-market",
+      "slug": "thais-market",
+      "name": "ThaisMarket",
+      "tagline": "Plataforma de compras, catálogo de produtos e gestão de pedidos para PC e Android.",
+      "description": "## ThaisMarket\n\nAplicativo multiplataforma para gestão de catálogo, vitrine de produtos e pedidos com sincronização em nuvem via **Supabase**.\n\n### Recursos principais\n- Navegação fluida com suporte offline e sincronização em tempo real\n- Painel integrado para acompanhamento de pedidos e estoque\n- Disponível para Windows e Android",
+      "category": "Produtividade",
+      "tags": ["marketplace", "comércio", "supabase", "pedidos"],
+      "developer": "Rennan Zambrotti",
+      "iconUrl": "https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?auto=format&fit=crop&w=256&q=80",
+      "bannerUrl": "https://images.unsplash.com/photo-1472851294608-062f824d29cc?auto=format&fit=crop&w=1200&q=80",
+      "screenshots": [
+        "https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?auto=format&fit=crop&w=1000&q=80",
+        "https://images.unsplash.com/photo-1472851294608-062f824d29cc?auto=format&fit=crop&w=1000&q=80"
+      ],
+      "featured": true,
+      "platforms": {
+        "windows": {
+          "version": "1.0.0",
+          "releaseDate": "2026-12-09",
+          "changelog": "- Lançamento v1.0.0\n- Integração completa com Supabase",
+          "installType": "portable_zip",
+          "fileName": "ThaisMarket-1.0.0-win64.zip",
+          "executableRelativePath": "ThaisMarket.exe",
+          "downloadUrl": "https://github.com/rennaz2702/thaismarket/releases/download/v1.0.0/ThaisMarket-1.0.0-win64.zip",
+          "sizeBytes": 36400000,
+          "sha256": "b94d27b9934d3e08a52e52d7da7dabfac484efe37a5380ee9088f7ace2efcde9"
+        },
+        "android": {
+          "packageName": "com.zambstore.thaismarket",
+          "version": "1.0.0",
+          "versionCode": 10,
+          "minSdk": 24,
+          "releaseDate": "2026-12-09",
+          "changelog": "- Build Capacitor Android v1.0.0\n- Layout otimizado para dispositivos móveis",
+          "fileName": "thaismarket-1.0.0.apk",
+          "downloadUrl": "https://github.com/rennaz2702/thaismarket/releases/download/v1.0.0/thaismarket-1.0.0.apk",
+          "sizeBytes": 18900000,
+          "sha256": "2c26b46b68ffc68ff99b453c1d30413413422d706483bfa0f98a5e886266e7ae"
+        }
+      }
+    },
+    {
+      "id": "canon-monitor",
+      "slug": "canon-monitor",
+      "name": "CanonMonitor",
+      "tagline": "Monitor de câmeras Canon em Rust nativo 64-bit com importador, análise e formatador SD.",
+      "description": "## CanonMonitor v4\n\nUtilitário desktop nativo de alta performance escrito em **Rust** (`eframe` + Canon EDSDK) para fotógrafos e equipes de produção.\n\n### Recursos principais\n- Monitoramento em tempo real de câmeras Canon conectadas via USB\n- Importador com seleção múltipla e pré-visualização\n- Analisador de software/firmware e formatador de cartão SD",
+      "category": "Utilitários",
+      "tags": ["fotografia", "canon", "rust", "nativo"],
+      "developer": "Rennan Zambrotti",
+      "iconUrl": "https://images.unsplash.com/photo-1516035069371-29a1b244cc32?auto=format&fit=crop&w=256&q=80",
+      "bannerUrl": "https://images.unsplash.com/photo-1502920917128-1aa500764cbd?auto=format&fit=crop&w=1200&q=80",
+      "screenshots": [
+        "https://images.unsplash.com/photo-1516035069371-29a1b244cc32?auto=format&fit=crop&w=1000&q=80",
+        "https://images.unsplash.com/photo-1502920917128-1aa500764cbd?auto=format&fit=crop&w=1000&q=80"
+      ],
+      "featured": false,
+      "platforms": {
+        "windows": {
+          "version": "4.0.0",
+          "releaseDate": "2026-12-09",
+          "changelog": "- Reescrito em Rust 64-bit nativo (v4.0.0)\n- Novo importador multi-select e suporte a EDSDK.dll",
+          "installType": "portable_zip",
+          "fileName": "CanonMonitor-4.0.0-win64.zip",
+          "executableRelativePath": "CanonMonitor.exe",
+          "downloadUrl": "https://github.com/rennaz2702/CanonMonitor/releases/download/v4.0.0/CanonMonitor-4.0.0-win64.zip",
+          "sizeBytes": 12294656,
+          "sha256": "6c2f25611e28b1d258d272175b53e8aa19147e615480e3b73f29bc88f4003c27"
+        }
+      }
+    },
+    {
+      "id": "cache-cleaner",
+      "slug": "cache-cleaner",
+      "name": "CacheCleaner",
+      "tagline": "Limpador nativo 64-bit em Rust para cache e arquivos temporários do Windows.",
+      "description": "## CacheCleaner v4\n\nFerramenta leve e nativa em **Rust** (`eframe`) para limpeza segura de caches de sistema, arquivos temporários e autorização única de administrador.\n\n### Recursos principais\n- Execução portátil instantânea em arquivo único `.exe`\n- Limpeza de temporários do Windows, navegadores e caches de desenvolvimento\n- Autorização única de administrador com relatório detalhado",
+      "category": "Utilitários",
+      "tags": ["limpeza", "windows", "rust", "otimização"],
+      "developer": "Rennan Zambrotti",
+      "iconUrl": "https://images.unsplash.com/photo-1558494949-ef010cbdcc31?auto=format&fit=crop&w=256&q=80",
+      "bannerUrl": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1200&q=80",
+      "screenshots": [
+        "https://images.unsplash.com/photo-1558494949-ef010cbdcc31?auto=format&fit=crop&w=1000&q=80",
+        "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1000&q=80"
+      ],
+      "featured": false,
+      "platforms": {
+        "windows": {
+          "version": "4.0.0",
+          "releaseDate": "2026-12-09",
+          "changelog": "- Reescrito em Rust 64-bit nativo (v4.0.0)\n- Autorização única de administrador (One-Time Admin)",
+          "installType": "portable_exe",
+          "fileName": "CacheCleaner.exe",
+          "executableRelativePath": "CacheCleaner.exe",
+          "downloadUrl": "https://github.com/rennaz2702/CacheCleaner/releases/download/v4.0.0/CacheCleaner.exe",
+          "sizeBytes": 11662336,
+          "sha256": "d242021538ee1164a34400a870c85dcda1ce28e71561b5209c235c8fac746f02"
+        }
+      }
+    },
+    {
+      "id": "fichas-asas-de-anjo",
+      "slug": "fichas-asas-de-anjo",
+      "name": "Fichas Asas de Anjo",
+      "tagline": "Gerenciador oficial de fichas de personagem para o sistema Asas de Anjo RPG.",
+      "description": "## Fichas Asas de Anjo\n\nAplicativo dedicado para criar, editar, rolar dados e gerenciar fichas completas do universo **Asas de Anjo RPG**.\n\n### Repositório oficial\n- Código-fonte e releases em [github.com/rennaz2702/fichas-asas-de-anjo](https://github.com/rennaz2702/fichas-asas-de-anjo/)\n- Funciona offline no Windows (Tauri) e no Android",
+      "category": "Jogos & Arte",
+      "tags": ["rpg", "fichas", "asas-de-anjo", "offline"],
+      "developer": "rennaz2702",
+      "iconUrl": "https://images.unsplash.com/photo-1511512578047-dfb367046420?auto=format&fit=crop&w=256&q=80",
+      "bannerUrl": "https://images.unsplash.com/photo-1534447677768-be436bb09401?auto=format&fit=crop&w=1200&q=80",
+      "screenshots": [
+        "https://images.unsplash.com/photo-1511512578047-dfb367046420?auto=format&fit=crop&w=1000&q=80",
+        "https://images.unsplash.com/photo-1534447677768-be436bb09401?auto=format&fit=crop&w=1000&q=80"
+      ],
+      "featured": true,
+      "platforms": {
+        "windows": {
+          "version": "1.0.0",
+          "releaseDate": "2026-12-09",
+          "changelog": "- Lançamento v1.0.0 para desktop Windows\n- Fichas interativas de Asas de Anjo RPG",
+          "installType": "portable_zip",
+          "fileName": "fichas-asas-de-anjo-1.0.0-win64.zip",
+          "executableRelativePath": "AsasDeAnjoRPG.exe",
+          "downloadUrl": "https://github.com/rennaz2702/fichas-asas-de-anjo/releases/download/v1.0.0/fichas-asas-de-anjo-1.0.0-win64.zip",
+          "sizeBytes": 38500000,
+          "sha256": "4b227777d4dd1fc61c6f884f48641d02b4d121d3fd328cb08b5531fcacdabf8a"
+        },
+        "android": {
+          "packageName": "com.rennaz2702.asasdeanjorpg",
+          "version": "1.0.0",
+          "versionCode": 10,
+          "minSdk": 24,
+          "releaseDate": "2026-12-09",
+          "changelog": "- Versão Android de bolso para mesas de RPG",
+          "fileName": "fichas-asas-de-anjo-1.0.0.apk",
+          "downloadUrl": "https://github.com/rennaz2702/fichas-asas-de-anjo/releases/download/v1.0.0/fichas-asas-de-anjo-1.0.0.apk",
+          "sizeBytes": 21400000,
+          "sha256": "ef2d127de37b942baad06145e54b0c619a1f22327b2ebbcfbec78f5564afe39d"
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+name = "zambstore-r2-presign"
+main = "src/index.ts"
+compatibility_date = "2025-01-01"
+
+[vars]
+R2_BUCKET_NAME = "zambstore-binaries"
+R2_PUBLIC_BASE_URL = "https://cdn.seudominio.com"
+ALLOWED_ORIGIN = "*"
+
+# Configure via `wrangler secret put <NOME>`:
+# - R2_ACCOUNT_ID
+# - R2_ACCESS_KEY_ID
+# - R2_SECRET_ACCESS_KEY
+# - SUPABASE_URL
+# - SUPABASE_ANON_KEY
