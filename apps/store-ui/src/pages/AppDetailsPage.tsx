@@ -66,7 +66,7 @@ export function AppDetailsPage() {
           <div className="absolute inset-0 bg-gradient-to-t from-[#14161d] via-[#14161d]/40 to-transparent" />
         </div>
 
-        <div className="relative -mt-14 flex flex-col justify-between gap-6 px-6 pb-8 md:flex-row md:items-end">
+        <div className="relative z-10 -mt-14 flex flex-col justify-between gap-6 px-6 pb-8 md:flex-row md:items-end">
           <div className="flex items-end gap-5">
             <img
               src={app.iconUrl}

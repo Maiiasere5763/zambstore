@@ -35,7 +35,7 @@ export function AppCard({ app }: { app: AppEntry }) {
       </div>
 
       <div className="flex flex-1 flex-col px-4 pb-4 pt-1">
-        <div className="-mt-10 mb-3 flex items-end gap-3.5">
+        <div className="relative z-10 -mt-10 mb-3 flex items-end gap-3.5">
           <img
             src={app.iconUrl}
             alt={app.name}
