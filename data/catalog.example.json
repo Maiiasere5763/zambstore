@@ -20,10 +20,10 @@
           "version": "1.0.0",
           "releaseDate": "2026-12-11",
           "changelog": "- Lançamento inicial no ZambStore\n- Exportação de cartas em PNG e PDF\n- Persistência offline com IndexedDB",
-          "installType": "portable_zip",
-          "fileName": "mythos-forge-1.0.0-win64.zip",
+          "installType": "installer",
+          "fileName": "Mythos-Forge-v1.0.0-win-x64.msi",
           "executableRelativePath": "MythosForge.exe",
-          "downloadUrl": "https://github.com/Maiiasere5763/zambstore/releases/download/v1.0.0/mythos-forge-1.0.0-win64.zip",
+          "downloadUrl": "https://github.com/Maiiasere5763/mythology-card-studio/releases/download/v1.0.0/Mythos-Forge-v1.0.0-win-x64.msi",
           "sizeBytes": 42850000,
           "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
         },
@@ -34,8 +34,8 @@
           "minSdk": 24,
           "releaseDate": "2026-12-11",
           "changelog": "- Versão Android empacotada via Tauri v2\n- Interface responsiva para telas touch",
-          "fileName": "mythos-forge-1.0.0.apk",
-          "downloadUrl": "https://github.com/Maiiasere5763/zambstore/releases/download/v1.0.0/mythos-forge-1.0.0.apk",
+          "fileName": "Mythos-Forge-v1.0.0-android-universal.apk",
+          "downloadUrl": "https://github.com/Maiiasere5763/mythology-card-studio/releases/download/v1.0.0/Mythos-Forge-v1.0.0-android-universal.apk",
           "sizeBytes": 24600000,
           "sha256": "a665a45920422f9d417e4867efdc4fb8a04a1f3fff1fa07e998e86f7f7a27ae3"
         }
@@ -59,10 +59,10 @@
           "version": "1.0.0",
           "releaseDate": "2026-12-09",
           "changelog": "- Lançamento v1.0.0",
-          "installType": "portable_zip",
-          "fileName": "ThaisMarket-1.0.0-win64.zip",
+          "installType": "installer",
+          "fileName": "ThaisMarket-v1.0.0-windows-x64.msi",
           "executableRelativePath": "ThaisMarket.exe",
-          "downloadUrl": "https://github.com/Maiiasere5763/zambstore/releases/download/v1.0.0/ThaisMarket-1.0.0-win64.zip",
+          "downloadUrl": "https://github.com/Maiiasere5763/thaismarket/releases/download/v1.0.0/ThaisMarket-v1.0.0-windows-x64.msi",
           "sizeBytes": 36400000,
           "sha256": "b94d27b9934d3e08a52e52d7da7dabfac484efe37a5380ee9088f7ace2efcde9"
         },
@@ -73,8 +73,8 @@
           "minSdk": 24,
           "releaseDate": "2026-12-09",
           "changelog": "- Build Capacitor Android v1.0.0\n- Layout otimizado para dispositivos móveis",
-          "fileName": "thaismarket-1.0.0.apk",
-          "downloadUrl": "https://github.com/Maiiasere5763/zambstore/releases/download/v1.0.0/thaismarket-1.0.0.apk",
+          "fileName": "ThaisMarket-v1.0.0-android.apk",
+          "downloadUrl": "https://github.com/Maiiasere5763/thaismarket/releases/download/v1.0.0/ThaisMarket-v1.0.0-android.apk",
           "sizeBytes": 18900000,
           "sha256": "2c26b46b68ffc68ff99b453c1d30413413422d706483bfa0f98a5e886266e7ae"
         }
@@ -98,10 +98,10 @@
           "version": "4.0.0",
           "releaseDate": "2026-12-09",
           "changelog": "- Reescrito em Rust 64-bit nativo (v4.0.0)\n- Novo importador multi-select e suporte a EDSDK.dll",
-          "installType": "portable_zip",
-          "fileName": "CanonMonitor-4.0.0-win64.zip",
+          "installType": "portable_exe",
+          "fileName": "CanonMonitor.exe",
           "executableRelativePath": "CanonMonitor.exe",
-          "downloadUrl": "https://github.com/Maiiasere5763/zambstore/releases/download/v4.0.0/CanonMonitor-4.0.0-win64.zip",
+          "downloadUrl": "https://github.com/Maiiasere5763/CanonMonitor/releases/download/v4.0.0/CanonMonitor.exe",
           "sizeBytes": 12294656,
           "sha256": "6c2f25611e28b1d258d272175b53e8aa19147e615480e3b73f29bc88f4003c27"
         }
@@ -128,7 +128,7 @@
           "installType": "portable_exe",
           "fileName": "CacheCleaner.exe",
           "executableRelativePath": "CacheCleaner.exe",
-          "downloadUrl": "https://github.com/Maiiasere5763/zambstore/releases/download/v4.0.0/CacheCleaner.exe",
+          "downloadUrl": "https://github.com/Maiiasere5763/CacheCleaner/releases/download/v4.0.0/CacheCleaner.exe",
           "sizeBytes": 11662336,
           "sha256": "d242021538ee1164a34400a870c85dcda1ce28e71561b5209c235c8fac746f02"
         }
