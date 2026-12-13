@@ -16,6 +16,13 @@ export const HttpsUrlSchema = z
   }, 'A URL deve usar protocolo HTTPS');
 
 /**
+ * Validates media URLs (either strict HTTPS URLs or bundled local ./app-icons/ assets).
+ */
+export const MediaUrlSchema = HttpsUrlSchema.or(
+  z.string().regex(/^\.\/app-icons\/[a-z0-9._-]+\.(png|webp|jpg|jpeg|svg)$/i),
+);
+
+/**
  * Validates a 64-character hexadecimal SHA-256 hash.
  */
 export const Sha256Schema = z
@@ -75,9 +82,9 @@ export const AppEntrySchema = z.object({
   category: z.string().min(1),
   tags: z.array(z.string().min(1)),
   developer: z.string().min(1),
-  iconUrl: HttpsUrlSchema,
-  bannerUrl: HttpsUrlSchema,
-  screenshots: z.array(HttpsUrlSchema),
+  iconUrl: MediaUrlSchema,
+  bannerUrl: MediaUrlSchema,
+  screenshots: z.array(MediaUrlSchema),
   featured: z.boolean(),
   platforms: AppPlatformsSchema,
 });
