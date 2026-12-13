@@ -8,7 +8,7 @@ import {
 } from '@app-store/shared-types';
 import exampleCatalog from '../../../../data/catalog.example.json';
 
-const MOCK_STORAGE_KEY = 'zambstore_mock_catalog_v5';
+const MOCK_STORAGE_KEY = 'zambstore_mock_catalog_v6';
 
 export function getApiBaseUrl(): string | null {
   const url = import.meta.env.VITE_API_BASE_URL?.trim();
