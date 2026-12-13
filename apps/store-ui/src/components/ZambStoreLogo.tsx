@@ -8,25 +8,53 @@ export function ZambStoreLogo({ className = 'h-10 w-10' }: { className?: string 
       aria-label="ZambStore"
     >
       <defs>
-        <linearGradient id="zs-ui-bg" x1="0" y1="0" x2="512" y2="512" gradientUnits="userSpaceOnUse">
-          <stop offset="0%" stopColor="#0f172a" />
-          <stop offset="55%" stopColor="#1e1b4b" />
-          <stop offset="100%" stopColor="#090d1f" />
+        <linearGradient id="zs-ui-gold" x1="120" y1="40" x2="392" y2="470" gradientUnits="userSpaceOnUse">
+          <stop offset="0%" stopColor="#fef08a" />
+          <stop offset="45%" stopColor="#d4af37" />
+          <stop offset="100%" stopColor="#926614" />
         </linearGradient>
-        <linearGradient id="zs-ui-accent" x1="112" y1="112" x2="400" y2="400" gradientUnits="userSpaceOnUse">
-          <stop offset="0%" stopColor="#818cf8" />
-          <stop offset="50%" stopColor="#8b5cf6" />
-          <stop offset="100%" stopColor="#06b6d4" />
+        <linearGradient id="zs-ui-gold-dark" x1="256" y1="128" x2="256" y2="462" gradientUnits="userSpaceOnUse">
+          <stop offset="0%" stopColor="#b48622" />
+          <stop offset="100%" stopColor="#6b4b0d" />
         </linearGradient>
-        <linearGradient id="zs-ui-spark" x1="330" y1="96" x2="416" y2="182" gradientUnits="userSpaceOnUse">
-          <stop offset="0%" stopColor="#34d399" />
-          <stop offset="100%" stopColor="#06b6d4" />
-        </linearGradient>
+        <clipPath id="zs-ui-shield-clip">
+          <path d="M96 132 H416 V266 C416 372 256 462 256 462 C256 462 96 372 96 266 Z" />
+        </clipPath>
       </defs>
-      <rect x="16" y="16" width="480" height="480" rx="112" fill="url(#zs-ui-bg)" />
-      <rect x="18" y="18" width="476" height="476" rx="110" stroke="#6366f1" strokeOpacity="0.35" strokeWidth="4" />
-      <path d="M128 148 H372 L202 332 H384 V384 H128 L298 200 H128 Z" fill="url(#zs-ui-accent)" />
-      <path d="M368 104 L408 104 L408 144 L388 124 L350 162 L334 146 L372 108 Z" fill="url(#zs-ui-spark)" />
+      <path
+        d="M174 114 L156 62 L212 92 L256 38 L300 92 L356 62 L338 114 Z"
+        fill="url(#zs-ui-gold)"
+        stroke="#fef9c3"
+        strokeOpacity="0.5"
+        strokeWidth="3"
+        strokeLinejoin="round"
+      />
+      <rect x="172" y="110" width="168" height="14" rx="4" fill="url(#zs-ui-gold-dark)" />
+      <path
+        d="M88 126 H424 V268 C424 380 256 472 256 472 C256 472 88 380 88 268 Z"
+        fill="url(#zs-ui-gold)"
+      />
+      <g clipPath="url(#zs-ui-shield-clip)">
+        <rect x="96" y="132" width="160" height="340" fill="#0b0d14" />
+        <rect x="256" y="132" width="160" height="340" fill="#171f42" />
+        <line x1="256" y1="132" x2="256" y2="462" stroke="#d4af37" strokeOpacity="0.28" strokeWidth="2" />
+      </g>
+      <path
+        d="M110 144 H402 V264 C402 358 256 442 256 442 C256 442 110 358 110 264 Z"
+        stroke="url(#zs-ui-gold)"
+        strokeOpacity="0.45"
+        strokeWidth="3"
+      />
+      <path d="M148 172 L156 184 L148 196 L140 184 Z" fill="#e2e8f0" fillOpacity="0.85" />
+      <path d="M364 172 L372 184 L364 196 L356 184 Z" fill="#fef08a" fillOpacity="0.9" />
+      <path
+        d="M172 198 H340 L214 334 H340 V372 H172 L298 236 H172 Z"
+        fill="url(#zs-ui-gold)"
+        stroke="#fef9c3"
+        strokeOpacity="0.4"
+        strokeWidth="2"
+        strokeLinejoin="round"
+      />
     </svg>
   );
 }
