@@ -12,7 +12,8 @@
       "tags": ["cartas", "mitologia", "design", "gamedev"],
       "developer": "ZambStore",
       "iconUrl": "./app-icons/mythos-forge.png",
-      "screenshots": [],
+      "bannerUrl": "./screenshots/mythos-forge-1.png",
+      "screenshots": ["./screenshots/mythos-forge-1.png"],
       "featured": true,
       "platforms": {
         "windows": {
@@ -50,7 +51,8 @@
       "tags": ["marketplace", "comércio", "pedidos"],
       "developer": "ZambStore",
       "iconUrl": "./app-icons/thais-market.png",
-      "screenshots": [],
+      "bannerUrl": "./screenshots/thais-market-1.png",
+      "screenshots": ["./screenshots/thais-market-1.png"],
       "featured": true,
       "platforms": {
         "windows": {
@@ -88,7 +90,8 @@
       "tags": ["fotografia", "canon", "rust", "nativo"],
       "developer": "ZambStore",
       "iconUrl": "./app-icons/canon-monitor.png",
-      "screenshots": [],
+      "bannerUrl": "./screenshots/canon-monitor-1.png",
+      "screenshots": ["./screenshots/canon-monitor-1.png"],
       "featured": false,
       "platforms": {
         "windows": {
@@ -114,7 +117,8 @@
       "tags": ["limpeza", "windows", "rust", "otimização"],
       "developer": "ZambStore",
       "iconUrl": "./app-icons/cache-cleaner.png",
-      "screenshots": [],
+      "bannerUrl": "./screenshots/cache-cleaner-1.png",
+      "screenshots": ["./screenshots/cache-cleaner-1.png"],
       "featured": false,
       "platforms": {
         "windows": {
@@ -140,7 +144,8 @@
       "tags": ["rpg", "fichas", "asas-de-anjo", "offline"],
       "developer": "rennaz2702",
       "iconUrl": "./app-icons/fichas-asas-de-anjo.png",
-      "screenshots": [],
+      "bannerUrl": "./screenshots/fichas-asas-de-anjo-1.png",
+      "screenshots": ["./screenshots/fichas-asas-de-anjo-1.png"],
       "featured": true,
       "platforms": {
         "windows": {

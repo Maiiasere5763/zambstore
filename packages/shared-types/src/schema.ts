@@ -19,7 +19,7 @@ export const HttpsUrlSchema = z
  * Validates media URLs (either strict HTTPS URLs or bundled local ./app-icons/ assets).
  */
 export const MediaUrlSchema = HttpsUrlSchema.or(
-  z.string().regex(/^\.\/app-icons\/[a-z0-9._-]+\.(png|webp|jpg|jpeg|svg)$/i),
+  z.string().regex(/^\.\/(app-icons|screenshots)\/[a-z0-9._-]+\.(png|webp|jpg|jpeg|svg)$/i),
 );
 
 /**
