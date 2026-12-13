@@ -152,11 +152,12 @@
           "version": "2.0.0",
           "releaseDate": "2026-12-13",
           "changelog": "- Lançamento v2.0.0 para desktop Windows\n- Fichas interativas de Asas de Anjo RPG",
-          "installType": "portable_exe",
-          "fileName": "fichas-asas-de-anjo.exe",
+          "installType": "installer",
+          "fileName": "Fichas.Asas.de.Anjo_2.0.0_x64-setup.exe",
           "executableRelativePath": "fichas-asas-de-anjo.exe",
-          "downloadUrl": "https://github.com/rennaz2702/fichas-asas-de-anjo/releases/download/v2.0.0/fichas-asas-de-anjo.exe",
-          "sizeBytes": 7552512,
+          "silentArgs": ["/S"],
+          "downloadUrl": "https://github.com/rennaz2702/fichas-asas-de-anjo/releases/download/v2.0.0/Fichas.Asas.de.Anjo_2.0.0_x64-setup.exe",
+          "sizeBytes": 4501870,
           "sha256": "4b227777d4dd1fc61c6f884f48641d02b4d121d3fd328cb08b5531fcacdabf8a"
         },
         "android": {
