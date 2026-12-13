@@ -1,61 +1,50 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" fill="none">
   <defs>
-    <linearGradient id="zs-gold" x1="120" y1="40" x2="392" y2="470" gradientUnits="userSpaceOnUse">
+    <linearGradient id="zs-gold" x1="100" y1="36" x2="412" y2="476" gradientUnits="userSpaceOnUse">
       <stop offset="0%" stop-color="#fef08a" />
-      <stop offset="45%" stop-color="#d4af37" />
-      <stop offset="100%" stop-color="#926614" />
+      <stop offset="45%" stop-color="#e2b93b" />
+      <stop offset="100%" stop-color="#a17218" />
     </linearGradient>
-    <linearGradient id="zs-gold-dark" x1="256" y1="128" x2="256" y2="462" gradientUnits="userSpaceOnUse">
+    <linearGradient id="zs-gold-band" x1="160" y1="108" x2="352" y2="124" gradientUnits="userSpaceOnUse">
       <stop offset="0%" stop-color="#b48622" />
-      <stop offset="100%" stop-color="#6b4b0d" />
+      <stop offset="50%" stop-color="#e2b93b" />
+      <stop offset="100%" stop-color="#8c6212" />
     </linearGradient>
     <clipPath id="zs-shield-clip">
-      <path d="M96 132 H416 V266 C416 372 256 462 256 462 C256 462 96 372 96 266 Z" />
+      <path d="M92 132 H420 V268 C420 380 256 468 256 468 C256 468 92 380 92 268 Z" />
     </clipPath>
   </defs>
 
-  <!-- Coronet / Timbre (3-point heraldic crown) -->
+  <!-- 3-point Heraldic Coronet -->
   <path
-    d="M174 114 L156 62 L212 92 L256 38 L300 92 L356 62 L338 114 Z"
+    d="M168 112 L148 54 L210 88 L256 32 L302 88 L364 54 L344 112 Z"
     fill="url(#zs-gold)"
     stroke="#fef9c3"
-    stroke-opacity="0.5"
+    stroke-opacity="0.55"
     stroke-width="3"
     stroke-linejoin="round"
   />
-  <rect x="172" y="110" width="168" height="14" rx="4" fill="url(#zs-gold-dark)" />
+  <rect x="166" y="108" width="180" height="14" rx="4" fill="url(#zs-gold-band)" />
 
   <!-- Outer Shield Border (Or) -->
   <path
-    d="M88 126 H424 V268 C424 380 256 472 256 472 C256 472 88 380 88 268 Z"
+    d="M78 124 H434 V270 C434 390 256 482 256 482 C256 482 78 390 78 270 Z"
     fill="url(#zs-gold)"
   />
 
   <!-- Inner Shield Field: Party per pale Sable & Deep Azure -->
   <g clip-path="url(#zs-shield-clip)">
-    <rect x="96" y="132" width="160" height="340" fill="#0b0d14" />
-    <rect x="256" y="132" width="160" height="340" fill="#171f42" />
-    <line x1="256" y1="132" x2="256" y2="462" stroke="#d4af37" stroke-opacity="0.28" stroke-width="2" />
+    <rect x="92" y="132" width="164" height="340" fill="#0b0d14" />
+    <rect x="256" y="132" width="164" height="340" fill="#172047" />
+    <line x1="256" y1="132" x2="256" y2="468" stroke="#e2b93b" stroke-opacity="0.24" stroke-width="2" />
   </g>
 
-  <!-- Inner Escutcheon Tressure -->
+  <!-- Bold Central Heraldic Z Monogram (Or) -->
   <path
-    d="M110 144 H402 V264 C402 358 256 442 256 442 C256 442 110 358 110 264 Z"
-    stroke="url(#zs-gold)"
-    stroke-opacity="0.45"
-    stroke-width="3"
-  />
-
-  <!-- Flanking Heraldic Mullets / Diamonds -->
-  <path d="M148 172 L156 184 L148 196 L140 184 Z" fill="#e2e8f0" fill-opacity="0.85" />
-  <path d="M364 172 L372 184 L364 196 L356 184 Z" fill="#fef08a" fill-opacity="0.9" />
-
-  <!-- Central Heraldic Z Monogram (Or) -->
-  <path
-    d="M172 198 H340 L214 334 H340 V372 H172 L298 236 H172 Z"
+    d="M156 184 H356 V224 L224 344 H356 V386 H156 V346 L288 226 H156 Z"
     fill="url(#zs-gold)"
     stroke="#fef9c3"
-    stroke-opacity="0.4"
+    stroke-opacity="0.45"
     stroke-width="2"
     stroke-linejoin="round"
   />

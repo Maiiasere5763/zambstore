@@ -58,7 +58,7 @@ export function Sidebar({
     <div className="flex h-full flex-col bg-[#0f1015] px-4 py-6">
       <div className="mb-8 flex items-center justify-between gap-3 px-2">
         <div className="flex items-center gap-3 min-w-0">
-          <ZambStoreLogo className="h-9 w-9 shrink-0 rounded-xl shadow-lg shadow-indigo-500/20" />
+          <ZambStoreLogo className="h-10 w-10 shrink-0 drop-shadow-[0_2px_8px_rgba(226,185,59,0.28)]" />
           <div className="min-w-0">
             <h1 className="truncate text-[15px] font-semibold tracking-tight text-zinc-100">
               {catalog?.storeName || 'ZambStore'}

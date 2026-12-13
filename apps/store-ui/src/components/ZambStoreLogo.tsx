@@ -8,50 +8,43 @@ export function ZambStoreLogo({ className = 'h-10 w-10' }: { className?: string 
       aria-label="ZambStore"
     >
       <defs>
-        <linearGradient id="zs-ui-gold" x1="120" y1="40" x2="392" y2="470" gradientUnits="userSpaceOnUse">
+        <linearGradient id="zs-ui-gold" x1="100" y1="36" x2="412" y2="476" gradientUnits="userSpaceOnUse">
           <stop offset="0%" stopColor="#fef08a" />
-          <stop offset="45%" stopColor="#d4af37" />
-          <stop offset="100%" stopColor="#926614" />
+          <stop offset="45%" stopColor="#e2b93b" />
+          <stop offset="100%" stopColor="#a17218" />
         </linearGradient>
-        <linearGradient id="zs-ui-gold-dark" x1="256" y1="128" x2="256" y2="462" gradientUnits="userSpaceOnUse">
+        <linearGradient id="zs-ui-gold-band" x1="160" y1="108" x2="352" y2="124" gradientUnits="userSpaceOnUse">
           <stop offset="0%" stopColor="#b48622" />
-          <stop offset="100%" stopColor="#6b4b0d" />
+          <stop offset="50%" stopColor="#e2b93b" />
+          <stop offset="100%" stopColor="#8c6212" />
         </linearGradient>
         <clipPath id="zs-ui-shield-clip">
-          <path d="M96 132 H416 V266 C416 372 256 462 256 462 C256 462 96 372 96 266 Z" />
+          <path d="M92 132 H420 V268 C420 380 256 468 256 468 C256 468 92 380 92 268 Z" />
         </clipPath>
       </defs>
       <path
-        d="M174 114 L156 62 L212 92 L256 38 L300 92 L356 62 L338 114 Z"
+        d="M168 112 L148 54 L210 88 L256 32 L302 88 L364 54 L344 112 Z"
         fill="url(#zs-ui-gold)"
         stroke="#fef9c3"
-        strokeOpacity="0.5"
+        strokeOpacity="0.55"
         strokeWidth="3"
         strokeLinejoin="round"
       />
-      <rect x="172" y="110" width="168" height="14" rx="4" fill="url(#zs-ui-gold-dark)" />
+      <rect x="166" y="108" width="180" height="14" rx="4" fill="url(#zs-ui-gold-band)" />
       <path
-        d="M88 126 H424 V268 C424 380 256 472 256 472 C256 472 88 380 88 268 Z"
+        d="M78 124 H434 V270 C434 390 256 482 256 482 C256 482 78 390 78 270 Z"
         fill="url(#zs-ui-gold)"
       />
       <g clipPath="url(#zs-ui-shield-clip)">
-        <rect x="96" y="132" width="160" height="340" fill="#0b0d14" />
-        <rect x="256" y="132" width="160" height="340" fill="#171f42" />
-        <line x1="256" y1="132" x2="256" y2="462" stroke="#d4af37" strokeOpacity="0.28" strokeWidth="2" />
+        <rect x="92" y="132" width="164" height="340" fill="#0b0d14" />
+        <rect x="256" y="132" width="164" height="340" fill="#172047" />
+        <line x1="256" y1="132" x2="256" y2="468" stroke="#e2b93b" strokeOpacity="0.24" strokeWidth="2" />
       </g>
       <path
-        d="M110 144 H402 V264 C402 358 256 442 256 442 C256 442 110 358 110 264 Z"
-        stroke="url(#zs-ui-gold)"
-        strokeOpacity="0.45"
-        strokeWidth="3"
-      />
-      <path d="M148 172 L156 184 L148 196 L140 184 Z" fill="#e2e8f0" fillOpacity="0.85" />
-      <path d="M364 172 L372 184 L364 196 L356 184 Z" fill="#fef08a" fillOpacity="0.9" />
-      <path
-        d="M172 198 H340 L214 334 H340 V372 H172 L298 236 H172 Z"
+        d="M156 184 H356 V224 L224 344 H356 V386 H156 V346 L288 226 H156 Z"
         fill="url(#zs-ui-gold)"
         stroke="#fef9c3"
-        strokeOpacity="0.4"
+        strokeOpacity="0.45"
         strokeWidth="2"
         strokeLinejoin="round"
       />
