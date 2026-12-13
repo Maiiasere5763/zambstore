@@ -83,7 +83,7 @@ export const AppEntrySchema = z.object({
   tags: z.array(z.string().min(1)),
   developer: z.string().min(1),
   iconUrl: MediaUrlSchema,
-  bannerUrl: MediaUrlSchema,
+  bannerUrl: MediaUrlSchema.optional(),
   screenshots: z.array(MediaUrlSchema),
   featured: z.boolean(),
   platforms: AppPlatformsSchema,

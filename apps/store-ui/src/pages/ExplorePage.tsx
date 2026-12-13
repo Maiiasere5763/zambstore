@@ -73,12 +73,21 @@ export function ExplorePage() {
   return (
     <div className="space-y-8">
       {heroApp && !searchQuery && platformFilter === 'all' && categoryFilter === 'Todas' && (
-        <section className="relative overflow-hidden rounded-3xl border border-white/[0.09] bg-[#14161d] shadow-2xl shadow-black/40">
-          <img
-            src={heroApp.bannerUrl}
-            alt={heroApp.name}
-            className="h-72 w-full object-cover opacity-45 sm:h-80"
-          />
+        <section className="relative overflow-hidden rounded-3xl border border-white/[0.09] bg-gradient-to-br from-[#1a1f3d] via-[#121420] to-[#09090b] shadow-2xl shadow-black/40">
+          {heroApp.bannerUrl ? (
+            <img
+              src={heroApp.bannerUrl}
+              alt={heroApp.name}
+              className="h-72 w-full object-cover opacity-45 sm:h-80"
+            />
+          ) : (
+            <img
+              src={heroApp.iconUrl}
+              alt=""
+              aria-hidden="true"
+              className="h-72 w-full scale-125 object-cover opacity-20 blur-3xl sm:h-80"
+            />
+          )}
           <div className="absolute inset-0 bg-gradient-to-r from-[#09090b] via-[#09090b]/85 to-transparent" />
           <div className="absolute inset-0 bg-gradient-to-t from-[#09090b]/90 via-transparent to-transparent" />
           <div className="relative -mt-72 flex h-72 flex-col justify-end p-6 sm:-mt-80 sm:h-80 sm:p-8 md:max-w-2xl">

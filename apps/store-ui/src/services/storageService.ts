@@ -58,7 +58,7 @@ export async function uploadBinary(
   const mode = getDataMode();
 
   if (mode !== 'cloud') {
-    return `https://github.com/meu-estudio/releases/download/v${version}/${encodeURIComponent(file.name)}`;
+    return `https://github.com/Maiiasere5763/zambstore/releases/download/v${version}/${encodeURIComponent(file.name)}`;
   }
 
   const presignEndpoint = import.meta.env.VITE_R2_PRESIGN_ENDPOINT;

@@ -57,12 +57,21 @@ export function AppDetailsPage() {
       </button>
 
       <div className="overflow-hidden rounded-3xl border border-white/[0.08] bg-[#14161d] shadow-2xl shadow-black/40">
-        <div className="relative h-56 w-full bg-zinc-900">
-          <img
-            src={app.bannerUrl}
-            alt={app.name}
-            className="h-full w-full object-cover opacity-60"
-          />
+        <div className="relative h-52 w-full overflow-hidden bg-gradient-to-br from-[#1b1f38] via-[#141624] to-[#0f1017]">
+          {app.bannerUrl ? (
+            <img
+              src={app.bannerUrl}
+              alt={app.name}
+              className="h-full w-full object-cover opacity-60"
+            />
+          ) : (
+            <img
+              src={app.iconUrl}
+              alt=""
+              aria-hidden="true"
+              className="h-full w-full scale-150 object-cover opacity-20 blur-3xl"
+            />
+          )}
           <div className="absolute inset-0 bg-gradient-to-t from-[#14161d] via-[#14161d]/40 to-transparent" />
         </div>
 

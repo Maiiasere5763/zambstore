@@ -35,11 +35,8 @@ function createEmptyApp(): AppEntry {
     description: '## Sobre o Aplicativo\n\nDescreva os recursos aqui.',
     category: 'Utilitários',
     tags: ['produtividade'],
-    developer: 'Meu Estúdio',
-    iconUrl:
-      'https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=256&q=80',
-    bannerUrl:
-      'https://images.unsplash.com/photo-1517694712202-14dd9538aa97?auto=format&fit=crop&w=1200&q=80',
+    developer: 'ZambStore',
+    iconUrl: './app-icons/mythos-forge.png',
     screenshots: [],
     featured: false,
     platforms: {
@@ -50,7 +47,7 @@ function createEmptyApp(): AppEntry {
         installType: 'portable_zip',
         fileName: 'app-1.0.0-win64.zip',
         executableRelativePath: 'App.exe',
-        downloadUrl: 'https://github.com/meu-estudio/releases/download/v1.0.0/app-1.0.0-win64.zip',
+        downloadUrl: 'https://github.com/Maiiasere5763/zambstore/releases/download/v1.0.0/app-1.0.0-win64.zip',
         sizeBytes: 1024000,
         sha256: 'e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855',
       },
@@ -439,11 +436,16 @@ export function AdminPage() {
               />
             </div>
             <div>
-              <label className="mb-1 block text-xs text-slate-400">URL do Banner (HTTPS)</label>
+              <label className="mb-1 block text-xs text-slate-400">URL do Banner (opcional, HTTPS)</label>
               <input
                 type="url"
-                value={editing.bannerUrl}
-                onChange={(e) => setEditing({ ...editing, bannerUrl: e.target.value })}
+                value={editing.bannerUrl || ''}
+                onChange={(e) =>
+                  setEditing({
+                    ...editing,
+                    bannerUrl: e.target.value.trim() || undefined,
+                  })
+                }
                 className="w-full rounded-xl border border-slate-700 bg-slate-950 px-3 py-2 text-sm text-slate-100"
               />
             </div>
@@ -658,7 +660,7 @@ export function AdminPage() {
                       platforms: {
                         ...editing.platforms,
                         android: {
-                          packageName: 'com.meuestudio.meuapp',
+                          packageName: 'com.zambstore.app',
                           version: '1.0.0',
                           versionCode: 1,
                           minSdk: 24,
@@ -666,7 +668,7 @@ export function AdminPage() {
                           changelog: '- Lançamento Android',
                           fileName: 'app-1.0.0.apk',
                           downloadUrl:
-                            'https://github.com/meu-estudio/releases/download/v1.0.0/app-1.0.0.apk',
+                            'https://github.com/Maiiasere5763/zambstore/releases/download/v1.0.0/app-1.0.0.apk',
                           sizeBytes: 15000000,
                           sha256:
                             'e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855',

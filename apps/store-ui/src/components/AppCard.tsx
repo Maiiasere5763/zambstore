@@ -19,14 +19,24 @@ export function AppCard({ app }: { app: AppEntry }) {
       onClick={() => setSelectedAppId(app.id)}
       className="group flex flex-col overflow-hidden rounded-2xl border border-white/[0.08] bg-[#14161d] text-left shadow-[inset_0_1px_0_0_rgba(255,255,255,0.04)] transition-all duration-200 hover:-translate-y-0.5 hover:border-indigo-400/35 hover:bg-[#191b24] hover:shadow-xl hover:shadow-black/40 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-indigo-500/70"
     >
-      <div className="relative h-36 w-full overflow-hidden bg-zinc-900">
-        <img
-          src={app.bannerUrl}
-          alt={app.name}
-          className="h-full w-full object-cover transition duration-500 group-hover:scale-105"
-          loading="lazy"
-        />
-        <div className="absolute inset-0 bg-gradient-to-t from-[#14161d] via-[#14161d]/25 to-transparent" />
+      <div className="relative h-32 w-full overflow-hidden bg-gradient-to-br from-[#1b1f38] via-[#141624] to-[#0f1017]">
+        {app.bannerUrl ? (
+          <img
+            src={app.bannerUrl}
+            alt={app.name}
+            className="h-full w-full object-cover transition duration-500 group-hover:scale-105"
+            loading="lazy"
+          />
+        ) : (
+          <img
+            src={app.iconUrl}
+            alt=""
+            aria-hidden="true"
+            className="h-full w-full scale-150 object-cover opacity-20 blur-2xl transition duration-500 group-hover:scale-[1.6]"
+            loading="lazy"
+          />
+        )}
+        <div className="absolute inset-0 bg-gradient-to-t from-[#14161d] via-[#14161d]/30 to-transparent" />
         {isInstalled && (
           <span className="absolute right-3 top-3 rounded-full bg-emerald-500/15 px-2.5 py-0.5 text-[11px] font-semibold text-emerald-300 ring-1 ring-emerald-500/35 backdrop-blur-md">
             Instalado

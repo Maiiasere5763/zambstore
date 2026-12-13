@@ -2,7 +2,7 @@
 name = "desktop-launcher"
 version = "1.0.0"
 description = "Launcher Desktop multiplataforma para Minha Loja"
-authors = ["Meu Estúdio"]
+authors = ["ZambStore"]
 edition = "2021"
 
 [lib]
